@@ -1,2 +1,7 @@
 secrets/** filter=git-crypt diff=git-crypt
 *.key filter=git-crypt diff=git-crypt
+
+# search.sh 不加密（方便在 GitHub 上查看用法）
+secrets/search.sh !filter !diff
+secrets/README.txt !filter !diff
+.gitattributes !filter !diff
